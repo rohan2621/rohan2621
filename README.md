@@ -1,200 +1,156 @@
 <div align="center">
 
-```
- ____    ___  _   _    _    _   _
-|  _ \  / _ \ | | | |   / \   | \ | |
-| |_) || | | || |_| |  / _ \  |  \| |
-|  _ < | |_| ||  _  | / ___ \ | |\  |
-|_| \_\ \___/ |_| |_|/_/   \_\|_| \_|
-
-  T I M A L S I N A   //   kernel v17.x-nepal   //   PID 1
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Rohan%20Timalsina&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Post-Quantum%20Crypto&descAlignY=58&descSize=17" alt="header" />
 
 <a href="https://github.com/rohan2621">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=800&color=00FF41&background=000000&center=true&vCenter=true&width=720&height=50&lines=%5B+OK+%5D+Started+AI%2FML+Subsystem;%5B+OK+%5D+Loaded+module%3A+post_quantum_crypto.ko;%5B+OK+%5D+Mounted+%2Fhome%2Frohan%2Fprojects;%5B+OK+%5D+Reached+target+Multi-User+System" alt="boot log" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+Rohan%2C+17%C2%B1+builder+from+Kathmandu;%24+cat+achievements.txt+%E2%86%92+%F0%9F%8F%86+Best+Pitch+%40+NCIT+Tech+Fest+2026;%24+./build+--ai+--security+--for-nepal;%24+echo+%22Let's+build+something+meaningful%22" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-![uptime](https://img.shields.io/badge/uptime-always%20building-00FF41?style=flat-square&labelColor=000000)
-![arch](https://img.shields.io/badge/arch-full--stack%20%2B%20AI%2FML-00FF41?style=flat-square&labelColor=000000)
-![tainted](https://img.shields.io/badge/tainted-by%20coffee-00FF41?style=flat-square&labelColor=000000)
-![award](https://img.shields.io/badge/award-Best%20Pitch%20NCIT%202026-FFD700?style=flat-square&labelColor=000000)
-![views](https://komarev.com/ghpvc/?username=rohan2621&label=syscalls&color=00FF41&style=flat-square&labelColor=000000)
+![Profile Views](https://komarev.com/ghpvc/?username=rohan2621&label=PROFILE%20VIEWS&color=00d9ff&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/rohan2621?label=FOLLOWERS&style=for-the-badge&color=2c5364&logo=github)
+![Location](https://img.shields.io/badge/KATHMANDU-NEPAL-DC143C?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Award](https://img.shields.io/badge/BEST%20PITCH-NCIT%202026-FFD700?style=for-the-badge&logo=trophy&logoColor=black)
 
 </div>
 
----
-
-### `$ uname -a`
-
-```
-Linux kathmandu 17.x-nepal #1 SMP PREEMPT Rohan Timalsina x86_64 GNU/Linux
-```
-
-### `$ dmesg | grep rohan`
-
-```diff
-[    0.000000] Linux version 17.x-nepal (rohan@st-xaviers) (gcc, curiosity 2.0)
-[    0.000412] BIOS-provided memory map: Kathmandu, Nepal
-+ [    0.001337] [  OK  ] Mounted school.fs          : St. Xavier's School (Computer Science)
-+ [    0.042000] [  OK  ] Started web.service        : React, Node.js, Express, Flask
-+ [    0.084000] [  OK  ] Started ai.service         : TensorFlow, PyTorch, XGBoost, OpenCV
-+ [    0.128000] [  OK  ] Loaded crypto.ko           : Kyber post-quantum cryptography
-+ [    0.256000] [  OK  ] Started founder.service    : NeoPaila (cultural storytelling)
-+ [    0.512000] [  OK  ] Awarded                    : Best Idea/Pitch, NCIT Tech Fest 2026
-! [    1.024000] [ WAIT ] Loading security.ko        : cybersecurity bootcamp in progress
-  [    1.337000] rohan: system ready. ready to build something meaningful.
-```
-
----
-
-### `$ cat /proc/cpuinfo`
-
-```
-processor   : 0
-model name  : Rohan Timalsina @ 17.x GHz
-location    : Kathmandu, Nepal
-education   : Computer Science, St. Xavier's School (2025 - present)
-roles       : Full-Stack Developer | AI/ML Builder | Founder
-interests   : cybersecurity, cryptography, wildfire intelligence, data science
-currently   : Data Science Bootcamp (Python) + Cybersecurity (Udemy)
-flags       : python js java cpp c sql react node express flask tensorflow pytorch
-bugs        : cannot stop starting new projects
-```
-
----
-
-### `$ make menuconfig` &nbsp;&nbsp;`# .config`
-
-```makefile
-#
-# Languages
-#
-CONFIG_PYTHON=y
-CONFIG_JAVASCRIPT=y
-CONFIG_JAVA=y
-CONFIG_CPP=y
-CONFIG_C=y
-CONFIG_SQL=y
-
-#
-# Web & Backend
-#
-CONFIG_REACT=y
-CONFIG_NODEJS=y
-CONFIG_EXPRESS=y
-CONFIG_FLASK=y
-CONFIG_POSTGRESQL=y
-CONFIG_MONGODB=y
-
-#
-# AI / ML & Data
-#
-CONFIG_TENSORFLOW=y
-CONFIG_KERAS=y
-CONFIG_PYTORCH=y
-CONFIG_OPENCV=y
-CONFIG_XGBOOST=y
-CONFIG_PANDAS_NUMPY=y
-CONFIG_NLP_NLTK_SPACY=y
-
-#
-# Security & Cryptography
-#
-CONFIG_CRYPTO_KYBER=y
-CONFIG_CYBERSECURITY=m        # loadable module, still compiling...
-CONFIG_OFFENSIVE_SECURITY=m   # in progress
-
-#
-# Tooling
-#
-CONFIG_GIT=y
-CONFIG_GITHUB=y
-
-# CONFIG_NEXT_BIG_THING is not set
-```
-
-<details>
-<summary><code>$ lsmod --visual</code> &nbsp;(click to expand)</summary>
 <br/>
+
+## `~/about`
+
+```bash
+rohan@kathmandu:~$ neofetch
+
+   ┌─────────────────────────────────────────────────┐
+   │  👤  User       Rohan Timalsina                 │
+   │  🏫  School     St. Xavier's School             │
+   │  📍  Location   Kathmandu, Nepal 🇳🇵             │
+   │  💻  Roles      Full-Stack · AI/ML · Founder    │
+   │  🔐  Focus      Cybersecurity · Cryptography    │
+   │  🌱  Founder    NeoPaila (cultural storytelling)│
+   │  🏆  Award      Best Idea/Pitch, NCIT Tech Fest │
+   │  📚  Learning   Advanced ML · Offensive Security│
+   │  ⚡  Status     Building. Always building.      │
+   └─────────────────────────────────────────────────┘
+```
+
+<br/>
+
+## `~/journey`
+
+```mermaid
+timeline
+    title Building in public, one project at a time
+    2025 : Started Computer Science at St. Xavier's
+         : Joined Uunchai (Nepal × USA) as a Cryptography & Mathematics coder
+         : Built a Kyber post-quantum encrypted chat app
+         : Founded NeoPaila to preserve Nepali heritage
+         : Began Data Science and Cybersecurity bootcamps
+    2026 : Built HealthGuard AI at Codeware Hackathon, KU
+         : Won Best Idea/Pitch at NCIT Tech Fest with FireGuard Nexus
+         : Pushing deeper into AI security and cryptography
+```
+
+<br/>
+
+## `~/projects`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔥 FireGuard Nexus
+**🏆 Best Idea/Pitch, NCIT Tech Fest 2026**
+
+AI-powered wildfire intelligence: real-time fire detection, risk prediction and spread simulation from satellite data, with automated reporting for faster emergency response.
+
+`AI/ML` `Satellite Data` `Simulation`
+
+[**View project →**](https://github.com/rohan2621/FireGuard-Nexus)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏔️ NeoPaila
+**Founder · Cultural Storytelling Platform**
+
+A youth-led digital home for Nepal's heritage, preserving stories, rituals and places with modern web tools.
+
+`React` `Node.js` `Web`
+
+[**View project →**](https://github.com/rohan2621/NeoPaila)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 Secure Web Chat
+**Uunchai Program · Nepal × USA**
+
+End-to-end encrypted chat using **Kyber post-quantum cryptography**, built with international mentors. Co-authored the research paper.
+
+`Cryptography` `Kyber` `Research`
+
+[**View project →**](https://github.com/rohan2621/secure-chat)
+
+</td>
+<td width="50%" valign="top">
+
+### ❤️ HealthGuard AI
+**Codeware Hackathon · Kathmandu University**
+
+Full-stack AI app: heart disease prediction with **XGBoost** and pneumonia detection with a **CNN**, delivering instant risk analysis.
+
+`XGBoost` `CNN` `Full-Stack`
+
+[**View project →**](https://github.com/rohan2621/HealthGuard-AI)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## `~/skills`
+
 <div align="center">
-<img src="https://skillicons.dev/icons?i=py,js,java,cpp,c,react,nodejs,express,flask,postgres,mongodb,tensorflow,pytorch,opencv,pandas,numpy,git,github,linux&perline=10" alt="skills" />
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,js,java,cpp,c,postgres&perline=6" alt="languages" />
+
+**Web & Backend**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,mongodb,postgres&perline=6" alt="web" />
+
+**AI / ML & Tools**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,pandas,numpy,git,github,linux&perline=8" alt="ml" />
+
 </div>
-</details>
 
----
+<br/>
 
-### `$ cat MAINTAINERS`
+## `~/focus`
 
-```
-FIREGUARD NEXUS
-M:  Rohan Timalsina <timalsianarohan9@gmail.com>
-S:  Awarded (Best Idea/Pitch, NCIT Tech Fest Hackathon 2026)
-W:  https://github.com/rohan2621/FireGuard-Nexus
-K:  wildfire|detection|risk-prediction|spread-simulation|satellite
-D:  AI-powered wildfire intelligence. Real-time fire detection, risk
-    prediction and spread simulation from satellite data, with
-    automated reporting for faster, data-driven emergency response.
+<table>
+<tr>
+<td align="center" width="25%">🤖<br/><b>AI / ML</b><br/><sub>Regression · CNNs · NLP<br/>XGBoost · TensorFlow · PyTorch</sub></td>
+<td align="center" width="25%">🔐<br/><b>Cryptography</b><br/><sub>Post-quantum · Kyber<br/>Secure messaging</sub></td>
+<td align="center" width="25%">🛡️<br/><b>Cybersecurity</b><br/><sub>Bootcamp in progress<br/>CTFs · Offensive security</sub></td>
+<td align="center" width="25%">🌐<br/><b>Full-Stack</b><br/><sub>React · Node · Express<br/>Flask · PostgreSQL</sub></td>
+</tr>
+</table>
 
-NEOPAILA
-M:  Rohan Timalsina <timalsianarohan9@gmail.com>
-S:  Maintained (Founder)
-W:  https://github.com/rohan2621/NeoPaila
-K:  culture|heritage|storytelling|nepal
-D:  Youth-led platform preserving Nepal's heritage through stories,
-    rituals and places, built with modern web tools.
+<br/>
 
-SECURE WEB CHAT (UUNCHAI)
-M:  Rohan Timalsina <timalsianarohan9@gmail.com>
-S:  Shipped (Nepal x USA virtual collaboration, Jan - Aug 2025)
-W:  https://github.com/rohan2621/secure-chat
-K:  kyber|post-quantum|e2ee|cryptography
-D:  End-to-end encrypted chat using Kyber post-quantum cryptography,
-    built with international mentors. Co-authored the research paper.
-
-HEALTHGUARD AI
-M:  Rohan Timalsina <timalsianarohan9@gmail.com>
-S:  Shipped (Codeware Hackathon, Kathmandu University)
-W:  https://github.com/rohan2621/HealthGuard-AI
-K:  xgboost|cnn|heart-disease|pneumonia|full-stack
-D:  Full-stack AI app. Heart disease prediction (XGBoost) and
-    pneumonia detection (CNN) with instant risk analysis.
-```
-
----
-
-### `$ git log --oneline --graph`
-
-```
-* 7f3a9c2 (HEAD -> main) feat: Best Idea/Pitch award at NCIT Tech Fest 2026 (FireGuard Nexus)
-* 4be81d0 feat: HealthGuard AI at Codeware Hackathon, Kathmandu University
-* c92e5a7 feat: NeoPaila launched, founder & web developer          (Jul 2025)
-* 1d6f4b8 feat: begin Data Science + Cybersecurity bootcamps        (Jun 2025)
-* a03c7e1 feat: Uunchai coding team, Kyber post-quantum chat app    (Jan - Aug 2025)
-* 00000001 init: Computer Science @ St. Xavier's School             (2025)
-```
-
----
-
-### `$ top -b -n1` &nbsp;&nbsp;`# focus allocation`
-
-```
-  PID  COMMAND            FOCUS
-    1  ai_ml              [##########################........]  AI / machine learning
-    2  full_stack         [######################............]  web + backend
-    3  cryptography       [##################................]  post-quantum, Kyber
-    4  cybersecurity      [###############...................]  bootcamp, ongoing
-    5  hackathons         [############......................]  ship fast, pitch well
-```
-
----
-
-### `$ tail -f /var/log/github`
+## `~/activity`
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=rohan2621&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&currStreakNum=00FF41&sideNums=00FF41&dates=9ca3af&sideLabels=ffffff" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=rohan2621&theme=tokyonight&hide_border=true&background=0f2027&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF" alt="GitHub streak" />
 
 <br/><br/>
 
@@ -206,24 +162,22 @@ D:  Full-stack AI app. Heart disease prediction (XGBoost) and
 
 </div>
 
----
+<br/>
 
-### `$ ssh rohan@contact`
+## `~/contact`
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/mail-timalsianarohan9@gmail.com-00FF41?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000)](mailto:timalsianarohan9@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-rohan2621-00FF41?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=000000)](https://linkedin.com/in/rohan2621)
-[![GitHub](https://img.shields.io/badge/github-rohan2621-00FF41?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=000000)](https://github.com/rohan2621)
+[![Email](https://img.shields.io/badge/Email-timalsianarohan9@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:timalsianarohan9@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rohan2621)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohan2621)
+
+<br/>
+
+> *"The best way to predict the future is to build it."*
+
+<sub>💡 Open to hackathons, collaborations and learning opportunities.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=130&section=footer" alt="footer" />
 
 </div>
-
-```
-Open to hackathons, collaborations and learning opportunities.
-
-Signed-off-by: Rohan Timalsina <timalsianarohan9@gmail.com>
-
-[  OK  ] Reached target Multi-User System.
-[  OK  ] Reached target Graphical Interface.
-rohan@kathmandu:~$ _
-```
