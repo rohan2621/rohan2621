@@ -43,12 +43,12 @@ I'm a student builder from Kathmandu, Nepal, working across **full-stack web dev
 <table>
 <tr>
 <td>
-<a href="https://github.com/rohan2621/FireGuard-Nexus">
+<a href="https://github.com/rohan2621/fireguard_nexus">
 <img src="assets/card-fireguard.svg" width="440" alt="FireGuard Nexus: AI wildfire intelligence, Best Pitch at NCIT Tech Fest 2026" />
 </a>
 </td>
 <td>
-<a href="https://github.com/rohan2621/NeoPaila">
+<a href="https://neopaila.vercel.app/">
 <img src="assets/card-neopaila.svg" width="440" alt="NeoPaila: cultural storytelling platform preserving Nepal's heritage" />
 </a>
 </td>
